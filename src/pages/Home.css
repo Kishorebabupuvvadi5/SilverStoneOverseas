@@ -1,0 +1,177 @@
+/* ================= HERO BACKGROUND ================= */
+.hero-section {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* 🔥 IMPORTANT (image comes from inline style) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+/* ================= GLOW ================= */
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.3;
+}
+
+.glow1 {
+  width: 300px;
+  height: 300px;
+  background: #4fa3ff;
+  top: -80px;
+  left: -80px;
+}
+
+.glow2 {
+  width: 300px;
+  height: 300px;
+  background: #90caf9;
+  bottom: -80px;
+  right: -80px;
+}
+
+/* ================= CONTENT ================= */
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 850px;      /* 🔥 FIX ALIGNMENT */
+  margin: auto;
+
+  animation: fadeUp 0.8s ease;
+}
+
+/* ================= TITLE ================= */
+.hero-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  background: linear-gradient(to right, #1E5FAF, #4FA3FF);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= SUBTITLE ================= */
+.hero-subtitle {
+  font-size: 18px;
+  color: #64748b;
+
+  max-width: 650px;       /* 🔥 BETTER READABILITY */
+  margin: 20px auto 0;
+}
+
+/* ================= BUTTONS ================= */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+/* 🔥 FORCE SIDE-BY-SIDE */
+.hero-buttons .btn {
+  width: auto !important;
+  min-width: 220px;
+  padding: 12px 26px;
+
+  border-radius: 12px;
+  font-weight: 500;
+
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.hero-buttons .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(30,95,175,0.25);
+}
+
+/* PRIMARY */
+.btn-primary-custom {
+  background: linear-gradient(to right, #1E5FAF, #4FA3FF);
+  border: none;
+  color: white;
+}
+
+/* OUTLINE */
+.btn-outline-custom {
+  border: 1.5px solid #1E5FAF;
+  color: #1E5FAF;
+}
+
+.btn-outline-custom:hover {
+  background: #1E5FAF;
+  color: white;
+}
+
+/* ================= STATS ================= */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.hero-stats h3 {
+  color: #1E5FAF;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.hero-stats p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .hero-title {
+    font-size: 30px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}

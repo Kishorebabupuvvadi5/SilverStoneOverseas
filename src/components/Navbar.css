@@ -1,0 +1,61 @@
+/* GLASS NAVBAR */
+.navbar-glass {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* LOGO */
+.logo {
+  height: 40px;
+}
+
+.navbar {
+  height: 70px;
+}
+
+/* LINKS */
+.nav-link {
+  position: relative;
+  padding: 8px 14px !important;
+  font-weight: 500;
+  color: #2E2E2E !important;
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.nav-link:hover {
+  color: #1E5FAF !important;
+  transform: translateY(-2px);
+}
+
+/* ACTIVE */
+.active-link {
+  color: #1E5FAF !important;
+  font-weight: 600;
+}
+
+/* SLIDING UNDERLINE */
+.nav-underline {
+  position: absolute;
+  bottom: -2px;
+  height: 3px;
+  background: linear-gradient(to right, #1E5FAF, #2362b9);
+  border-radius: 3px;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* BUTTON */
+.btn-primary-custom {
+  background: linear-gradient(to right, #0b3a73, #3870bf);
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+.btn-primary-custom:hover {
+  background: linear-gradient(to right, #3870bf, #0b3a73);
+  border: none;
+  color: white;
+  border-radius: 8px;
+}

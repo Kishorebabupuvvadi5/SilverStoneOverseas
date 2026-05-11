@@ -1,0 +1,129 @@
+/* ===== SECTION ===== */
+.countries-section {
+  padding: 100px 20px;
+  background: linear-gradient(to right, #f5f7fa, #e3f2fd);
+}
+
+/* ===== HEADINGS ===== */
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.subtitle {
+  color: #1E5FAF;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.desc {
+  color: #64748b;
+  margin: 15px 0 25px;
+}
+
+/* ===== BUTTON ===== */
+.explore-btn {
+  padding: 12px 28px;
+  border-radius: 12px;
+  background: linear-gradient(to right, #1E5FAF, #4FA3FF);
+  color: white;
+  border: none;
+  transition: 0.25s;
+}
+
+.explore-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ===== CARD ===== */
+.country-card {
+  position: relative;
+  padding: 30px 20px;
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.4);
+
+  box-shadow: 0 10px 30px rgba(30,95,175,0.08);
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* HOVER */
+.country-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(30,95,175,0.15);
+}
+
+/* ===== FLAG ===== */
+.flag-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: auto;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.flag-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== NAME ===== */
+.country-name {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* ===== STATS ===== */
+.country-stats {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ===== OVERLAY ===== */
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(30,95,175,0.9), transparent);
+  color: white;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  padding-bottom: 20px;
+
+  opacity: 0;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.country-card:hover .card-overlay {
+  opacity: 1;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .country-card {
+    padding: 20px;
+  }
+
+  .flag-circle {
+    width: 70px;
+    height: 70px;
+  }
+}

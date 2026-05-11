@@ -1,0 +1,204 @@
+/* ================= BACKGROUND ================= */
+.services-section {
+  background: linear-gradient(to right, #f5f7fa, #e3f2fd);
+  padding: 70px 20px;
+}
+
+/* ================= TITLE ================= */
+.services-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.services-subtitle {
+  color: #64748b;
+  margin-top: 10px;
+}
+
+/* ================= CARD ================= */
+.service-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px 20px;
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0 8px 25px rgba(30,95,175,0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+/* HOVER (smooth, not aggressive) */
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(30,95,175,0.15);
+}
+
+/* ================= ICON ================= */
+.service-icon {
+  font-size: 34px;
+  background: linear-gradient(to right, #1E5FAF, #4FA3FF);
+  color: white;
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* ================= TEXT ================= */
+.service-card h5 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* ================= WHY SECTION ================= */
+.why-section {
+  margin-top: 60px;
+}
+
+.why-title {
+  font-weight: 600;
+  color: #1E5FAF;
+}
+
+/* ================= WHY BOX ================= */
+.why-box {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid rgba(255,255,255,0.4);
+  transition: all 0.25s ease;
+}
+
+/* subtle hover */
+.why-box:hover {
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  transform: translateY(-3px);
+  color: #1E5FAF;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .services-title {
+    font-size: 26px;
+  }
+}
+
+/* ================= MODAL ================= */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-box {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 30px;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  animation: scaleIn 0.3s ease;
+}
+
+.modal-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* ================= WHY SECTION (FIXED PREMIUM) ================= */
+.why-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+/* pill style (much better than boxes) */
+.why-pill {
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(30,95,175,0.15);
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* subtle hover */
+.why-pill:hover {
+  background: rgba(30,95,175,0.08);
+  transform: translateY(-2px);
+  color: #1E5FAF;
+}
+
+/* CLOSE ICON */
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  border: none;
+  background: rgba(0,0,0,0.05);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.modal-close:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+/* BUTTON ROW */
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.modal-actions .btn {
+  min-width: 150px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+

@@ -1,0 +1,100 @@
+/* ================= CONTAINER ================= */
+.about-container {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #f5f7fa, #e3f2fd);
+}
+
+/* ================= HERO ================= */
+.about-hero {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(12px);
+  padding: 60px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0 8px 30px rgba(30,95,175,0.08);
+}
+
+.about-hero h1 {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #64748b;
+}
+
+/* ================= SECTION ================= */
+.section {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1E5FAF;
+}
+
+.section-text {
+  color: #475569;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+/* ================= CARDS ================= */
+
+/* GLASS CARD */
+.about-card {
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0 8px 25px rgba(30,95,175,0.08);
+  transition: all 0.3s ease;
+
+  display: flex;              /* 🔥 important */
+  flex-direction: column;
+  justify-content: center;    /* vertical alignment */
+  height: 100%;               /* 🔥 equal height */
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(30,95,175,0.15);
+}
+
+.about-card h4 {
+  color: #1E5FAF;
+  margin-bottom: 10px;
+}
+
+/* ================= WHY CARDS ================= */
+.choose-card {
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.4);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.choose-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  color: #1E5FAF;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 40px 15px;
+  }
+
+  .section {
+    margin-top: 40px;
+  }
+}
